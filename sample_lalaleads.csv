@@ -1,0 +1,447 @@
+date_operation,client,statut_pipeline,montant,source
+2024-08-11,Vandelay,Perdu,0.0,Campagne Q3
+2024-08-11,Innotech,Négociation,1726.65,Campagne Q3
+2024-08-13,Hooli,Demo,2201.24,Campagne Q3
+2024-08-13,Acme SA,Gagné,574.77,Campagne Q3
+2024-08-14,Globex,Négociation,1987.61,Campagne Q3
+2024-08-15,Globex,Gagné,2650.44,Campagne Q3
+2024-08-16,Vandelay,Demo,3623.82,Campagne Q3
+2024-08-16,Acme SA,Demo,1650.2,Campagne Q3
+2024-08-17,Soylent,Prospect,0.0,Campagne Q3
+2024-08-17,Acme SA,Prospect,0.0,Campagne Q3
+2024-08-18,Globex,Demo,2472.48,Campagne Q3
+2024-08-19,Hooli,Perdu,0.0,Campagne Q3
+2024-08-19,Hooli,Prospect,0.0,Campagne Q3
+2024-08-20,Globex,Négociation,326.61,Campagne Q3
+2024-08-20,Soylent,Gagné,3110.85,Campagne Q3
+2024-08-21,Globex,Perdu,0.0,Campagne Q3
+2024-08-21,Hooli,Gagné,3120.57,Campagne Q3
+2024-08-22,Acme SA,Demo,2014.31,Campagne Q3
+2024-08-22,Globex,Gagné,1271.3,Campagne Q3
+2024-08-24,Soylent,Négociation,3941.44,Campagne Q3
+2024-08-24,Acme SA,Prospect,0.0,Campagne Q3
+2024-08-25,Hooli,Gagné,1265.19,Campagne Q3
+2024-08-26,Acme SA,Gagné,3062.94,Campagne Q3
+2024-08-26,Soylent,Perdu,0.0,Campagne Q3
+2024-08-28,Acme SA,Négociation,3592.82,Campagne Q3
+2024-08-29,Innotech,Demo,2236.61,Campagne Q3
+2024-08-30,Umbrella,Gagné,1404.24,Campagne Q3
+2024-08-30,Hooli,Prospect,0.0,Campagne Q3
+2024-08-30,Innotech,Négociation,2733.16,Campagne Q3
+2024-08-31,Globex,Prospect,0.0,Campagne Q3
+2024-09-01,Umbrella,Gagné,668.66,Campagne Q3
+2024-09-01,Innotech,Gagné,2942.71,Campagne Q3
+2024-09-02,Globex,Négociation,702.92,Campagne Q3
+2024-09-04,Soylent,Demo,4009.61,Campagne Q3
+2024-09-04,Vandelay,Gagné,2492.58,Campagne Q3
+2024-09-05,Globex,Négociation,2111.68,Campagne Q3
+2024-09-05,Globex,Négociation,1483.1,Campagne Q3
+2024-09-09,Acme SA,Prospect,0.0,Campagne Q3
+2024-09-09,Soylent,Demo,2357.66,Campagne Q3
+2024-09-12,Stark Industries,Demo,2947.42,Campagne Q3
+2024-09-12,Hooli,Demo,2034.62,Campagne Q3
+2024-09-13,Vandelay,Demo,2329.85,Campagne Q3
+2024-09-14,Stark Industries,Demo,2482.63,Campagne Q3
+2024-09-15,Stark Industries,Prospect,0.0,Campagne Q3
+2024-09-16,Vandelay,Demo,773.37,Campagne Q3
+2024-09-17,Umbrella,Perdu,0.0,Campagne Q3
+2024-09-17,Soylent,Demo,2497.68,Campagne Q3
+2024-09-18,Innotech,Gagné,2458.8,Campagne Q3
+2024-09-19,Soylent,Gagné,2472.36,Campagne Q3
+2024-09-19,Globex,Demo,2604.13,Campagne Q3
+2024-09-19,Umbrella,Gagné,821.88,Campagne Q3
+2024-09-20,Stark Industries,Demo,1532.44,Campagne Q3
+2024-09-21,Vandelay,Gagné,1822.23,Campagne Q3
+2024-09-23,Stark Industries,Gagné,1854.39,Campagne Q3
+2024-09-23,Umbrella,Demo,3032.85,Campagne Q3
+2024-09-23,Globex,Prospect,0.0,Campagne Q3
+2024-09-24,Globex,Gagné,1361.34,Campagne Q3
+2024-09-24,Hooli,Gagné,2208.86,Campagne Q3
+2024-09-27,Innotech,Gagné,1775.23,Campagne Q3
+2024-09-27,Vandelay,Gagné,1815.23,Campagne Q3
+2024-09-28,Innotech,Gagné,3149.29,Campagne Q3
+2024-09-29,Stark Industries,Gagné,2395.17,Campagne Q3
+2024-09-29,Hooli,Demo,2455.15,Campagne Q3
+2024-09-30,Acme SA,Demo,502.28,Campagne Q3
+2024-09-30,Globex,Prospect,0.0,Campagne Q3
+2024-09-30,Vandelay,Perdu,0.0,Campagne Q3
+2024-10-01,Vandelay,Perdu,0.0,Campagne Q4
+2024-10-02,Vandelay,Négociation,3068.3,Campagne Q4
+2024-10-04,Stark Industries,Négociation,1063.65,Campagne Q4
+2024-10-06,Stark Industries,Perdu,0.0,Campagne Q4
+2024-10-06,Globex,Prospect,0.0,Campagne Q4
+2024-10-06,Globex,Demo,2283.86,Campagne Q4
+2024-10-07,Umbrella,Gagné,3258.21,Campagne Q4
+2024-10-08,Stark Industries,Demo,2959.49,Campagne Q4
+2024-10-08,Globex,Demo,1915.82,Campagne Q4
+2024-10-09,Acme SA,Prospect,0.0,Campagne Q4
+2024-10-10,Umbrella,Demo,1088.78,Campagne Q4
+2024-10-11,Stark Industries,Gagné,3463.1,Campagne Q4
+2024-10-12,Umbrella,Négociation,1624.44,Campagne Q4
+2024-10-13,Hooli,Prospect,0.0,Campagne Q4
+2024-10-13,Vandelay,Gagné,2120.62,Campagne Q4
+2024-10-13,Acme SA,Gagné,665.78,Campagne Q4
+2024-10-14,Stark Industries,Prospect,0.0,Campagne Q4
+2024-10-14,Vandelay,Gagné,2790.07,Campagne Q4
+2024-10-15,Innotech,Demo,1601.27,Campagne Q4
+2024-10-19,Globex,Demo,3375.67,Campagne Q4
+2024-10-20,Stark Industries,Demo,1589.83,Campagne Q4
+2024-10-21,Acme SA,Négociation,1247.07,Campagne Q4
+2024-10-22,Soylent,Perdu,0.0,Campagne Q4
+2024-10-22,Umbrella,Négociation,2802.68,Campagne Q4
+2024-10-23,Innotech,Négociation,2705.06,Campagne Q4
+2024-10-24,Soylent,Demo,2112.78,Campagne Q4
+2024-10-26,Hooli,Demo,2562.51,Campagne Q4
+2024-10-28,Hooli,Gagné,1181.54,Campagne Q4
+2024-10-29,Stark Industries,Demo,2831.31,Campagne Q4
+2024-10-29,Globex,Perdu,0.0,Campagne Q4
+2024-10-30,Innotech,Perdu,0.0,Campagne Q4
+2024-10-30,Stark Industries,Demo,930.24,Campagne Q4
+2024-10-30,Hooli,Négociation,531.08,Campagne Q4
+2024-10-30,Umbrella,Demo,3965.95,Campagne Q4
+2024-11-02,Innotech,Négociation,2329.73,Campagne Q4
+2024-11-03,Hooli,Demo,2269.58,Campagne Q4
+2024-11-05,Umbrella,Gagné,2561.37,Campagne Q4
+2024-11-06,Hooli,Perdu,0.0,Campagne Q4
+2024-11-08,Vandelay,Gagné,3055.11,Campagne Q4
+2024-11-10,Hooli,Prospect,0.0,Campagne Q4
+2024-11-11,Soylent,Demo,2369.85,Campagne Q4
+2024-11-12,Innotech,Gagné,3193.94,Campagne Q4
+2024-11-12,Globex,Gagné,1056.54,Campagne Q4
+2024-11-12,Innotech,Perdu,0.0,Campagne Q4
+2024-11-14,Innotech,Prospect,0.0,Campagne Q4
+2024-11-15,Soylent,Gagné,2369.98,Campagne Q4
+2024-11-15,Soylent,Perdu,0.0,Campagne Q4
+2024-11-15,Acme SA,Prospect,0.0,Campagne Q4
+2024-11-16,Stark Industries,Perdu,0.0,Campagne Q4
+2024-11-16,Innotech,Négociation,1907.35,Campagne Q4
+2024-11-18,Umbrella,Perdu,0.0,Campagne Q4
+2024-11-19,Umbrella,Négociation,1066.34,Campagne Q4
+2024-11-19,Acme SA,Perdu,0.0,Campagne Q4
+2024-11-20,Innotech,Prospect,0.0,Campagne Q4
+2024-11-20,Hooli,Négociation,2053.98,Campagne Q4
+2024-11-20,Vandelay,Prospect,0.0,Campagne Q4
+2024-11-20,Vandelay,Perdu,0.0,Campagne Q4
+2024-11-21,Innotech,Perdu,0.0,Campagne Q4
+2024-11-21,Acme SA,Négociation,2340.98,Campagne Q4
+2024-11-21,Stark Industries,Demo,2460.35,Campagne Q4
+2024-11-24,Hooli,Demo,2451.85,Campagne Q4
+2024-11-25,Hooli,Demo,2151.09,Campagne Q4
+2024-11-25,Hooli,Prospect,0.0,Campagne Q4
+2024-11-26,Hooli,Prospect,0.0,Campagne Q4
+2024-11-29,Globex,Prospect,0.0,Campagne Q4
+2024-11-29,Stark Industries,Demo,1992.97,Campagne Q4
+2024-11-30,Hooli,Gagné,956.91,Campagne Q4
+2024-12-01,Acme SA,Négociation,1649.9,Campagne Q4
+2024-12-01,Soylent,Négociation,1902.42,Campagne Q4
+2024-12-03,Globex,Gagné,1443.89,Campagne Q4
+2024-12-03,Soylent,Négociation,1671.33,Campagne Q4
+2024-12-03,Stark Industries,Gagné,2151.14,Campagne Q4
+2024-12-04,Innotech,Demo,2181.68,Campagne Q4
+2024-12-05,Globex,Demo,3626.95,Campagne Q4
+2024-12-07,Vandelay,Gagné,1013.91,Campagne Q4
+2024-12-08,Acme SA,Gagné,1270.47,Campagne Q4
+2024-12-08,Globex,Demo,1859.41,Campagne Q4
+2024-12-09,Acme SA,Gagné,2257.43,Campagne Q4
+2024-12-09,Innotech,Gagné,2555.98,Campagne Q4
+2024-12-11,Globex,Gagné,1659.26,Campagne Q4
+2024-12-12,Vandelay,Prospect,0.0,Campagne Q4
+2024-12-13,Acme SA,Perdu,0.0,Campagne Q4
+2024-12-14,Globex,Négociation,1977.05,Campagne Q4
+2024-12-15,Soylent,Demo,2167.96,Campagne Q4
+2024-12-17,Hooli,Perdu,0.0,Campagne Q4
+2024-12-17,Innotech,Négociation,2080.02,Campagne Q4
+2024-12-18,Umbrella,Demo,776.51,Campagne Q4
+2024-12-19,Vandelay,Prospect,0.0,Campagne Q4
+2024-12-21,Vandelay,Négociation,3467.15,Campagne Q4
+2024-12-23,Stark Industries,Négociation,2854.42,Campagne Q4
+2024-12-23,Globex,Demo,1293.48,Campagne Q4
+2024-12-23,Globex,Prospect,0.0,Campagne Q4
+2024-12-24,Stark Industries,Négociation,2187.04,Campagne Q4
+2024-12-24,Stark Industries,Négociation,2063.26,Campagne Q4
+2024-12-24,Stark Industries,Demo,2341.23,Campagne Q4
+2024-12-24,Stark Industries,Gagné,2370.09,Campagne Q4
+2024-12-25,Umbrella,Gagné,1305.39,Campagne Q4
+2024-12-26,Globex,Demo,2489.88,Campagne Q4
+2024-12-26,Innotech,Prospect,0.0,Campagne Q4
+2024-12-27,Globex,Perdu,0.0,Campagne Q4
+2024-12-28,Vandelay,Demo,77.67,Campagne Q4
+2024-12-29,Umbrella,Gagné,2913.93,Campagne Q4
+2024-12-31,Stark Industries,Négociation,3381.18,Campagne Q4
+2024-12-31,Innotech,Demo,1341.14,Campagne Q4
+2025-01-01,Acme SA,Gagné,2677.13,Campagne Q1
+2025-01-01,Soylent,Gagné,1243.6,Campagne Q1
+2025-01-02,Vandelay,Gagné,1679.53,Campagne Q1
+2025-01-02,Innotech,Gagné,2284.74,Campagne Q1
+2025-01-02,Acme SA,Demo,1991.2,Campagne Q1
+2025-01-04,Umbrella,Négociation,3348.22,Campagne Q1
+2025-01-04,Globex,Négociation,2596.85,Campagne Q1
+2025-01-04,Umbrella,Demo,3163.5,Campagne Q1
+2025-01-06,Vandelay,Prospect,0.0,Campagne Q1
+2025-01-06,Innotech,Négociation,2078.43,Campagne Q1
+2025-01-06,Vandelay,Demo,631.51,Campagne Q1
+2025-01-07,Soylent,Prospect,0.0,Campagne Q1
+2025-01-07,Vandelay,Négociation,856.75,Campagne Q1
+2025-01-08,Soylent,Prospect,0.0,Campagne Q1
+2025-01-09,Soylent,Négociation,1703.6,Campagne Q1
+2025-01-09,Soylent,Demo,1042.5,Campagne Q1
+2025-01-10,Hooli,Prospect,0.0,Campagne Q1
+2025-01-12,Soylent,Gagné,3088.87,Campagne Q1
+2025-01-12,Soylent,Gagné,3674.66,Campagne Q1
+2025-01-14,Stark Industries,Demo,2494.7,Campagne Q1
+2025-01-15,Vandelay,Demo,2434.74,Campagne Q1
+2025-01-17,Acme SA,Gagné,2583.51,Campagne Q1
+2025-01-17,Acme SA,Demo,512.54,Campagne Q1
+2025-01-18,Umbrella,Négociation,2289.56,Campagne Q1
+2025-01-18,Stark Industries,Demo,2244.54,Campagne Q1
+2025-01-19,Umbrella,Négociation,1849.31,Campagne Q1
+2025-01-20,Soylent,Prospect,0.0,Campagne Q1
+2025-01-22,Vandelay,Négociation,4426.68,Campagne Q1
+2025-01-23,Stark Industries,Demo,2175.48,Campagne Q1
+2025-01-23,Vandelay,Demo,2461.68,Campagne Q1
+2025-01-24,Vandelay,Gagné,1522.5,Campagne Q1
+2025-01-24,Globex,Prospect,0.0,Campagne Q1
+2025-01-25,Soylent,Demo,3291.35,Campagne Q1
+2025-01-25,Globex,Gagné,814.7,Campagne Q1
+2025-01-26,Soylent,Perdu,0.0,Campagne Q1
+2025-01-26,Stark Industries,Négociation,1872.93,Campagne Q1
+2025-01-27,Soylent,Négociation,2293.28,Campagne Q1
+2025-01-27,Vandelay,Négociation,1425.7,Campagne Q1
+2025-01-27,Soylent,Négociation,2402.01,Campagne Q1
+2025-01-28,Stark Industries,Gagné,1519.18,Campagne Q1
+2025-01-28,Acme SA,Prospect,0.0,Campagne Q1
+2025-01-29,Stark Industries,Gagné,2542.88,Campagne Q1
+2025-01-30,Vandelay,Demo,2064.42,Campagne Q1
+2025-02-01,Globex,Demo,2100.19,Campagne Q1
+2025-02-01,Globex,Négociation,2999.56,Campagne Q1
+2025-02-01,Hooli,Demo,1128.93,Campagne Q1
+2025-02-03,Soylent,Gagné,3770.24,Campagne Q1
+2025-02-04,Stark Industries,Demo,1370.8,Campagne Q1
+2025-02-05,Innotech,Gagné,348.42,Campagne Q1
+2025-02-05,Hooli,Négociation,1289.53,Campagne Q1
+2025-02-06,Vandelay,Prospect,0.0,Campagne Q1
+2025-02-07,Globex,Perdu,0.0,Campagne Q1
+2025-02-08,Hooli,Gagné,3148.78,Campagne Q1
+2025-02-08,Stark Industries,Demo,2160.65,Campagne Q1
+2025-02-10,Hooli,Négociation,4252.97,Campagne Q1
+2025-02-11,Globex,Gagné,1559.27,Campagne Q1
+2025-02-12,Innotech,Perdu,0.0,Campagne Q1
+2025-02-12,Innotech,Perdu,0.0,Campagne Q1
+2025-02-13,Innotech,Négociation,2838.09,Campagne Q1
+2025-02-14,Acme SA,Prospect,0.0,Campagne Q1
+2025-02-14,Innotech,Gagné,1412.45,Campagne Q1
+2025-02-15,Stark Industries,Demo,1472.83,Campagne Q1
+2025-02-15,Innotech,Demo,2876.66,Campagne Q1
+2025-02-15,Stark Industries,Prospect,0.0,Campagne Q1
+2025-02-16,Vandelay,Gagné,1859.4,Campagne Q1
+2025-02-16,Innotech,Prospect,0.0,Campagne Q1
+2025-02-17,Innotech,Prospect,0.0,Campagne Q1
+2025-02-17,Acme SA,Demo,2000.46,Campagne Q1
+2025-02-20,Acme SA,Gagné,2194.39,Campagne Q1
+2025-02-20,Globex,Demo,2481.9,Campagne Q1
+2025-02-21,Innotech,Perdu,0.0,Campagne Q1
+2025-02-21,Hooli,Négociation,2351.86,Campagne Q1
+2025-02-22,Soylent,Perdu,0.0,Campagne Q1
+2025-02-22,Soylent,Prospect,0.0,Campagne Q1
+2025-02-23,Acme SA,Négociation,2007.19,Campagne Q1
+2025-02-24,Umbrella,Négociation,1108.18,Campagne Q1
+2025-02-25,Soylent,Demo,1651.3,Campagne Q1
+2025-02-25,Umbrella,Négociation,2289.4,Campagne Q1
+2025-02-28,Soylent,Gagné,1573.92,Campagne Q1
+2025-02-28,Vandelay,Prospect,0.0,Campagne Q1
+2025-02-28,Umbrella,Négociation,3448.85,Campagne Q1
+2025-03-01,Hooli,Gagné,3056.87,Campagne Q1
+2025-03-01,Innotech,Demo,1758.6,Campagne Q1
+2025-03-02,Acme SA,Demo,2108.61,Campagne Q1
+2025-03-02,Vandelay,Négociation,2479.56,Campagne Q1
+2025-03-04,Stark Industries,Perdu,0.0,Campagne Q1
+2025-03-04,Hooli,Perdu,0.0,Campagne Q1
+2025-03-05,Innotech,Prospect,0.0,Campagne Q1
+2025-03-06,Innotech,Prospect,0.0,Campagne Q1
+2025-03-10,Acme SA,Perdu,0.0,Campagne Q1
+2025-03-13,Stark Industries,Perdu,0.0,Campagne Q1
+2025-03-14,Innotech,Prospect,0.0,Campagne Q1
+2025-03-14,Acme SA,Gagné,1470.09,Campagne Q1
+2025-03-15,Innotech,Demo,2846.19,Campagne Q1
+2025-03-15,Innotech,Négociation,2974.07,Campagne Q1
+2025-03-15,Innotech,Demo,2742.66,Campagne Q1
+2025-03-15,Stark Industries,Prospect,0.0,Campagne Q1
+2025-03-16,Globex,Demo,2114.81,Campagne Q1
+2025-03-16,Acme SA,Perdu,0.0,Campagne Q1
+2025-03-17,Vandelay,Demo,1763.55,Campagne Q1
+2025-03-18,Stark Industries,Demo,1117.86,Campagne Q1
+2025-03-18,Globex,Demo,2611.28,Campagne Q1
+2025-03-19,Acme SA,Demo,2841.57,Campagne Q1
+2025-03-20,Soylent,Négociation,2302.48,Campagne Q1
+2025-03-20,Soylent,Demo,915.82,Campagne Q1
+2025-03-20,Umbrella,Demo,2113.32,Campagne Q1
+2025-03-23,Acme SA,Prospect,0.0,Campagne Q1
+2025-03-24,Globex,Perdu,0.0,Campagne Q1
+2025-03-24,Stark Industries,Négociation,1720.41,Campagne Q1
+2025-03-24,Acme SA,Négociation,2045.81,Campagne Q1
+2025-03-26,Globex,Gagné,1907.06,Campagne Q1
+2025-03-26,Stark Industries,Prospect,0.0,Campagne Q1
+2025-03-27,Vandelay,Demo,1910.33,Campagne Q1
+2025-03-28,Soylent,Demo,2125.55,Campagne Q1
+2025-03-29,Umbrella,Prospect,0.0,Campagne Q1
+2025-03-30,Stark Industries,Demo,3521.44,Campagne Q1
+2025-03-30,Stark Industries,Gagné,3076.34,Campagne Q1
+2025-03-31,Soylent,Perdu,0.0,Campagne Q1
+2025-03-31,Umbrella,Perdu,0.0,Campagne Q1
+2025-04-01,Soylent,Prospect,0.0,Campagne Q2
+2025-04-02,Stark Industries,Prospect,0.0,Campagne Q2
+2025-04-02,Innotech,Prospect,0.0,Campagne Q2
+2025-04-02,Hooli,Négociation,1525.94,Campagne Q2
+2025-04-06,Globex,Gagné,1473.43,Campagne Q2
+2025-04-06,Hooli,Prospect,0.0,Campagne Q2
+2025-04-07,Stark Industries,Perdu,0.0,Campagne Q2
+2025-04-07,Vandelay,Négociation,1241.83,Campagne Q2
+2025-04-11,Globex,Demo,2015.18,Campagne Q2
+2025-04-12,Soylent,Gagné,1534.31,Campagne Q2
+2025-04-12,Hooli,Demo,906.93,Campagne Q2
+2025-04-14,Globex,Prospect,0.0,Campagne Q2
+2025-04-14,Soylent,Gagné,2395.01,Campagne Q2
+2025-04-14,Umbrella,Perdu,0.0,Campagne Q2
+2025-04-15,Globex,Négociation,2845.23,Campagne Q2
+2025-04-16,Innotech,Prospect,0.0,Campagne Q2
+2025-04-16,Vandelay,Perdu,0.0,Campagne Q2
+2025-04-16,Innotech,Négociation,2186.32,Campagne Q2
+2025-04-18,Umbrella,Gagné,1545.23,Campagne Q2
+2025-04-19,Innotech,Gagné,2281.42,Campagne Q2
+2025-04-19,Stark Industries,Demo,2714.92,Campagne Q2
+2025-04-19,Soylent,Gagné,2753.12,Campagne Q2
+2025-04-20,Globex,Gagné,4216.7,Campagne Q2
+2025-04-20,Hooli,Négociation,3665.13,Campagne Q2
+2025-04-21,Stark Industries,Négociation,2236.16,Campagne Q2
+2025-04-21,Innotech,Gagné,1258.99,Campagne Q2
+2025-04-24,Soylent,Demo,892.25,Campagne Q2
+2025-04-25,Innotech,Demo,172.56,Campagne Q2
+2025-04-25,Hooli,Gagné,2961.86,Campagne Q2
+2025-04-27,Hooli,Demo,679.5,Campagne Q2
+2025-04-29,Vandelay,Prospect,0.0,Campagne Q2
+2025-04-29,Hooli,Prospect,0.0,Campagne Q2
+2025-04-30,Soylent,Négociation,3757.32,Campagne Q2
+2025-05-01,Vandelay,Gagné,3116.91,Campagne Q2
+2025-05-02,Vandelay,Gagné,2446.5,Campagne Q2
+2025-05-03,Globex,Prospect,0.0,Campagne Q2
+2025-05-04,Vandelay,Demo,1004.43,Campagne Q2
+2025-05-05,Acme SA,Prospect,0.0,Campagne Q2
+2025-05-05,Vandelay,Gagné,99.32,Campagne Q2
+2025-05-05,Stark Industries,Demo,2268.93,Campagne Q2
+2025-05-07,Stark Industries,Prospect,0.0,Campagne Q2
+2025-05-07,Acme SA,Demo,1780.79,Campagne Q2
+2025-05-08,Hooli,Gagné,2124.39,Campagne Q2
+2025-05-09,Vandelay,Demo,1206.14,Campagne Q2
+2025-05-10,Umbrella,Gagné,1382.47,Campagne Q2
+2025-05-10,Globex,Gagné,1302.82,Campagne Q2
+2025-05-11,Globex,Gagné,1846.65,Campagne Q2
+2025-05-11,Soylent,Demo,729.86,Campagne Q2
+2025-05-12,Globex,Gagné,2614.72,Campagne Q2
+2025-05-13,Globex,Demo,2934.05,Campagne Q2
+2025-05-13,Umbrella,Demo,1947.94,Campagne Q2
+2025-05-14,Umbrella,Négociation,1883.2,Campagne Q2
+2025-05-15,Acme SA,Gagné,2453.97,Campagne Q2
+2025-05-16,Innotech,Perdu,0.0,Campagne Q2
+2025-05-16,Umbrella,Demo,3696.21,Campagne Q2
+2025-05-16,Innotech,Perdu,0.0,Campagne Q2
+2025-05-18,Hooli,Gagné,2030.02,Campagne Q2
+2025-05-18,Umbrella,Prospect,0.0,Campagne Q2
+2025-05-19,Hooli,Gagné,2816.35,Campagne Q2
+2025-05-20,Innotech,Négociation,1646.31,Campagne Q2
+2025-05-20,Stark Industries,Demo,3033.17,Campagne Q2
+2025-05-20,Vandelay,Demo,2787.81,Campagne Q2
+2025-05-22,Globex,Prospect,0.0,Campagne Q2
+2025-05-22,Umbrella,Prospect,0.0,Campagne Q2
+2025-05-24,Acme SA,Gagné,155.84,Campagne Q2
+2025-05-24,Innotech,Demo,884.62,Campagne Q2
+2025-05-24,Hooli,Gagné,2670.87,Campagne Q2
+2025-05-24,Globex,Négociation,4417.08,Campagne Q2
+2025-05-25,Umbrella,Négociation,2968.8,Campagne Q2
+2025-05-27,Acme SA,Négociation,3991.16,Campagne Q2
+2025-05-28,Globex,Prospect,0.0,Campagne Q2
+2025-05-28,Umbrella,Demo,1452.8,Campagne Q2
+2025-05-29,Globex,Demo,2209.33,Campagne Q2
+2025-05-31,Soylent,Prospect,0.0,Campagne Q2
+2025-06-02,Globex,Demo,2652.5,Campagne Q2
+2025-06-02,Umbrella,Négociation,827.73,Campagne Q2
+2025-06-02,Globex,Gagné,2664.96,Campagne Q2
+2025-06-03,Stark Industries,Demo,2173.56,Campagne Q2
+2025-06-03,Acme SA,Perdu,0.0,Campagne Q2
+2025-06-03,Vandelay,Gagné,2405.52,Campagne Q2
+2025-06-03,Hooli,Gagné,1842.68,Campagne Q2
+2025-06-04,Umbrella,Prospect,0.0,Campagne Q2
+2025-06-04,Innotech,Négociation,2620.82,Campagne Q2
+2025-06-05,Acme SA,Perdu,0.0,Campagne Q2
+2025-06-05,Soylent,Gagné,1142.97,Campagne Q2
+2025-06-05,Globex,Demo,1293.34,Campagne Q2
+2025-06-06,Innotech,Gagné,1523.78,Campagne Q2
+2025-06-07,Umbrella,Négociation,2331.88,Campagne Q2
+2025-06-10,Acme SA,Négociation,3292.21,Campagne Q2
+2025-06-11,Innotech,Demo,2230.27,Campagne Q2
+2025-06-11,Soylent,Gagné,1975.61,Campagne Q2
+2025-06-11,Umbrella,Prospect,0.0,Campagne Q2
+2025-06-12,Umbrella,Négociation,1644.58,Campagne Q2
+2025-06-13,Soylent,Demo,3056.18,Campagne Q2
+2025-06-14,Umbrella,Perdu,0.0,Campagne Q2
+2025-06-14,Stark Industries,Négociation,2330.55,Campagne Q2
+2025-06-15,Innotech,Demo,361.45,Campagne Q2
+2025-06-15,Umbrella,Prospect,0.0,Campagne Q2
+2025-06-15,Vandelay,Prospect,0.0,Campagne Q2
+2025-06-15,Acme SA,Prospect,0.0,Campagne Q2
+2025-06-16,Umbrella,Prospect,0.0,Campagne Q2
+2025-06-17,Acme SA,Perdu,0.0,Campagne Q2
+2025-06-18,Acme SA,Demo,4390.34,Campagne Q2
+2025-06-19,Acme SA,Perdu,0.0,Campagne Q2
+2025-06-21,Soylent,Perdu,0.0,Campagne Q2
+2025-06-22,Stark Industries,Gagné,2160.29,Campagne Q2
+2025-06-23,Soylent,Prospect,0.0,Campagne Q2
+2025-06-24,Stark Industries,Gagné,3072.78,Campagne Q2
+2025-06-24,Globex,Demo,3093.54,Campagne Q2
+2025-06-25,Hooli,Prospect,0.0,Campagne Q2
+2025-06-28,Stark Industries,Demo,3112.41,Campagne Q2
+2025-06-29,Hooli,Gagné,3214.26,Campagne Q2
+2025-06-30,Umbrella,Demo,3732.44,Campagne Q2
+2025-06-30,Soylent,Gagné,7.12,Campagne Q2
+2025-06-30,Soylent,Prospect,0.0,Campagne Q2
+2025-06-30,Vandelay,Prospect,0.0,Campagne Q2
+2025-07-01,Soylent,Demo,3038.73,Campagne Q3
+2025-07-01,Innotech,Gagné,3643.17,Campagne Q3
+2025-07-03,Hooli,Demo,3358.0,Campagne Q3
+2025-07-03,Vandelay,Négociation,618.34,Campagne Q3
+2025-07-04,Acme SA,Demo,1640.99,Campagne Q3
+2025-07-04,Innotech,Gagné,2206.53,Campagne Q3
+2025-07-04,Acme SA,Prospect,0.0,Campagne Q3
+2025-07-05,Globex,Négociation,3050.54,Campagne Q3
+2025-07-06,Umbrella,Gagné,2732.25,Campagne Q3
+2025-07-11,Hooli,Demo,3759.91,Campagne Q3
+2025-07-14,Innotech,Gagné,1477.9,Campagne Q3
+2025-07-15,Acme SA,Prospect,0.0,Campagne Q3
+2025-07-15,Globex,Négociation,3359.52,Campagne Q3
+2025-07-15,Hooli,Demo,1268.51,Campagne Q3
+2025-07-16,Umbrella,Gagné,1492.22,Campagne Q3
+2025-07-16,Soylent,Négociation,2928.12,Campagne Q3
+2025-07-17,Umbrella,Gagné,3176.81,Campagne Q3
+2025-07-18,Acme SA,Négociation,3097.5,Campagne Q3
+2025-07-20,Stark Industries,Prospect,0.0,Campagne Q3
+2025-07-21,Innotech,Gagné,1370.35,Campagne Q3
+2025-07-21,Innotech,Gagné,2870.25,Campagne Q3
+2025-07-22,Umbrella,Demo,2526.97,Campagne Q3
+2025-07-22,Stark Industries,Demo,1023.75,Campagne Q3
+2025-07-22,Acme SA,Négociation,766.91,Campagne Q3
+2025-07-25,Umbrella,Gagné,3807.88,Campagne Q3
+2025-07-26,Vandelay,Perdu,0.0,Campagne Q3
+2025-07-26,Vandelay,Gagné,3887.11,Campagne Q3
+2025-07-27,Vandelay,Demo,2524.1,Campagne Q3
+2025-07-28,Soylent,Négociation,593.6,Campagne Q3
+2025-07-28,Acme SA,Prospect,0.0,Campagne Q3
+2025-07-29,Umbrella,Négociation,2025.62,Campagne Q3
+2025-08-01,Soylent,Perdu,0.0,Campagne Q3
+2025-08-01,Vandelay,Prospect,0.0,Campagne Q3
+2025-08-04,Innotech,Prospect,0.0,Campagne Q3
+2025-08-04,Acme SA,Prospect,0.0,Campagne Q3
+2025-08-05,Vandelay,Perdu,0.0,Campagne Q3
+2025-08-05,Hooli,Négociation,2569.31,Campagne Q3
+2025-08-05,Globex,Perdu,0.0,Campagne Q3
+2025-08-06,Stark Industries,Demo,2674.36,Campagne Q3
+2025-08-06,Umbrella,Demo,1989.58,Campagne Q3
+2025-08-07,Soylent,Gagné,1506.64,Campagne Q3

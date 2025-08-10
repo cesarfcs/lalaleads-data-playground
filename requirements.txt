@@ -1,0 +1,8 @@
+streamlit>=1.29
+pandas
+plotly
+python-dateutil
+python-pptx
+reportlab
+kaleido
+pillow
